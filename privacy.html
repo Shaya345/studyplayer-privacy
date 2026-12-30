@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>檐影播放器（安卓版）隐私政策</title>
+<style>
+body{max-width:860px;margin:0 auto;padding:28px 18px 60px;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2328;background:#fff}
+h1{font-size:26px;line-height:1.4;margin:0 0 20px;text-align:center}
+h2{font-size:20px;margin:30px 0 12px;padding-left:10px;border-left:4px solid #0a59f7}
+p{margin:10px 0}
+ul{margin:8px 0 12px;padding-left:24px}
+li{margin:6px 0}
+li.sub{margin-left:16px;list-style-type:circle}
+hr{border:0;border-top:1px solid #e5e7eb;margin:22px 0}
+code{background:#f3f4f6;padding:1px 5px;border-radius:4px;font-size:14px}
+a{color:#0a59f7;word-break:break-all}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid #d0d7de;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f6f8fa}
+</style>
+</head>
+<body>
+<h1>檐影播放器（安卓版）隐私政策</h1>
+<p>生效日期：2026 年 12 月 30 日<br>
+更新日期：2026 年 12 月 30 日<br>
+开发者：陈祥<br>
+联系方式：345201311@qq.com</p>
+<hr>
+<h2>一、我们是谁</h2>
+<p>「檐影播放器」（以下简称&quot;本应用&quot;，安卓版包名 com.hbbackup.studyplayer.android）由开发者陈祥独立开发和提供，运行于 Android 8.0（API 26）及以上的手机、平板等 Android 设备。</p>
+<p>本应用是一款<strong>纯本地</strong>的视频播放工具，用于播放你设备上已有的视频与音频文件，并提供播放进度记忆、时间点笔记、笔记导出导入、字幕挂载、悬浮小窗播放等辅助功能。</p>
+<h2>二、产品简介</h2>
+<p>本应用为纯本地播放器，支持常见视频格式以及 AVI / FLV / WMV 等格式的本地播放（后者通过内置的 LibVLC 软解内核完成），并记录播放进度与时间点笔记。应用不联网、不上传任何数据，所有信息仅保存在你的设备本机。</p>
+<h2>三、我们收集哪些信息</h2>
+<p><strong>我们不收集、不上传、不共享、不交易任何个人信息。</strong></p>
+<p>具体说明：</p>
+<p>1. 本应用<strong>不申请网络权限</strong>（安装包未声明 android.permission.INTERNET），在技术上不具备将任何数据发送到服务器的能力。<br>
+2. 本应用<strong>没有账号体系</strong>，无需注册、登录，不收集手机号、邮箱、设备标识符、位置、通讯录、相册列表、应用列表等信息。<br>
+3. 本应用<strong>不含第三方广告、统计、推送、崩溃上报等 SDK</strong>，不进行用户画像，不做任何形式的数据变现。<br>
+4. 你在应用内产生的以下数据，仅保存在本机应用私有目录内：</p>
+<ul>
+<li class="sub">视频与音频列表（你主动通过系统文件选择器导入的文件记录，保存的是系统授权的文件地址 URI）</li>
+<li class="sub">每个文件的播放进度、播放速度、音量</li>
+<li class="sub">你编写的笔记（时间点 + 文字）</li>
+<li class="sub">分组名称、排序等偏好设置</li>
+<li class="sub">你是否已同意本隐私政策的标记</li>
+</ul>
+<p>上述数据不会离开你的设备。卸载本应用即全部删除。</p>
+<h2>四、我们申请哪些系统权限，为什么</h2>
+<p>本应用的安装包只声明以下 5 项权限（另有 AndroidX 自动生成的应用私有签名权限 DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION，仅用于约束应用内部广播，不涉及个人信息），全部用于正常播放与悬浮小窗播放，不涉及读取你的存储、相册、位置、通讯录、相机、麦克风或电话状态：</p>
+<div class="table-wrap"><table>
+<thead><tr><th>权限</th><th>类型</th><th>用途</th><th>触发时机</th></tr></thead><tbody>
+<tr><td>android.permission.SYSTEM_ALERT_WINDOW（显示在其他应用的上层 / 悬浮窗）</td><td>特殊权限（需用户在系统设置中手动开启）</td><td>仅用于「悬浮小窗播放」：在你主动开启悬浮小窗时，把播放小窗显示在其他应用上方，方便边看边用其他应用</td><td>你首次开启悬浮小窗播放时，应用会说明原因并跳转到系统「显示在其他应用上层」设置页</td></tr>
+<tr><td>android.permission.POST_NOTIFICATIONS（通知）</td><td>普通权限（Android 13 及以上）</td><td>在悬浮小窗播放期间显示「悬浮窗播放」前台服务通知，告知你应用正在以小窗播放</td><td>Android 13 及以上首次开启悬浮小窗播放时</td></tr>
+<tr><td>android.permission.FOREGROUND_SERVICE（前台服务）</td><td>普通权限</td><td>在悬浮小窗播放期间以前台服务保持播放稳定，避免离开应用后被系统随即回收</td><td>开启悬浮小窗播放时</td></tr>
+<tr><td>android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK（媒体播放前台服务）</td><td>普通权限（Android 14 及以上）</td><td>将上述前台服务的类型声明为「媒体播放（mediaPlayback）」，仅用于悬浮小窗播放</td><td>开启悬浮小窗播放时</td></tr>
+<tr><td>android.permission.ACCESS_NETWORK_STATE（网络状态）</td><td>普通权限</td><td>仅由 Media3 等媒体组件检查系统网络状态，本应用未声明 INTERNET 权限，不发起任何网络请求、不传输任何数据</td><td>系统或媒体组件查询时</td></tr>
+</tbody></table></div>
+<p>补充说明：</p>
+<ul>
+<li>本应用<strong>不申请</strong>读取存储 / 相册权限（未声明 READ_EXTERNAL_STORAGE、WRITE_EXTERNAL_STORAGE、READ_MEDIA_VIDEO、READ_MEDIA_AUDIO、READ_MEDIA_IMAGES、ACCESS_MEDIA_LOCATION），也<strong>不申请</strong>位置、通讯录、相机、麦克风、电话等权限。</li>
+<li>你导入视频、音频、字幕或文件夹时，使用的是 Android 系统自带的文件选择器（Storage Access Framework，SAF）：只有你在系统选择器里亲手选中的文件或目录，系统才会把对应的访问地址授权给本应用。本应用不会扫描、读取你设备上的其他文件。</li>
+<li>你可以随时在「系统设置 → 应用 → 檐影播放器 → 权限」或「显示在其他应用上层」中撤销上述授权；撤销后仅影响对应功能（例如悬浮小窗无法使用），不影响你设备上的原始文件，也不影响其他本地播放功能。</li>
+<li>关闭悬浮小窗或在小窗中返回后，前台服务立即停止，「悬浮窗播放」通知随之移除；本应用不存在开机自启、后台常驻或监听端口。</li>
+</ul>
+<h2>五、我们如何存储你的信息</h2>
+<p>你导入文件的记录、播放进度、播放速度、音量、分组、笔记、隐私同意标记等数据，全部保存在你设备上本应用的私有目录内（应用内部存储，其他应用无法读取）。</p>
+<ul>
+<li>存储位置：仅在你的设备本机，不上传至任何服务器，不备份至我们的服务器（本应用没有服务器）。</li>
+<li>存储期限：直至你在应用内删除，或卸载本应用。</li>
+<li>删除方式：应用内「移出列表」「删除笔记」「删除分组」；或卸载应用一次性清除全部数据。</li>
+<li>跨境传输：不存在。本应用不进行任何数据传输。</li>
+</ul>
+<h2>六、我们如何处理你导入的内容</h2>
+<ul>
+<li>视频、音频、字幕文件始终留在原位置，本应用<strong>只读不改</strong>，不复制、不移动、不上传、不转码上传。</li>
+<li>「移出列表」只会删除本应用内的播放记录与笔记索引，<strong>不会删除你设备上的文件</strong>（应用内会有明确提示）。</li>
+<li>笔记导出、笔记导入时，文件保存 / 读取位置由你通过系统文件选择器自行决定，内容完全由你掌控。</li>
+<li>笔记导入会读取你选中的 JSON 备份文件并合并到本机笔记记录，不联网、不上传。</li>
+</ul>
+<h2>七、第三方开源组件</h2>
+<p>本应用使用以下开源组件：</p>
+<div class="table-wrap"><table>
+<thead><tr><th>组件</th><th>版本</th><th>许可证</th><th>用途</th><th>源码地址</th></tr></thead><tbody>
+<tr><td>AndroidX Media3（ExoPlayer）</td><td>1.4.1</td><td>Apache License 2.0</td><td>常见格式的本地播放内核</td><td><a href="https://github.com/androidx/media">https://github.com/androidx/media</a></td></tr>
+<tr><td>LibVLC（VLC for Android / libvlc-android）</td><td>3.6.5</td><td>LGPL-2.1 or later</td><td>AVI / FLV / WMV 等格式的软件解码（软解）</td><td><a href="https://www.videolan.org/vlc/libvlc.html">https://www.videolan.org/vlc/libvlc.html</a></td></tr>
+<tr><td>Kotlin 标准库、AndroidX / Jetpack Compose 等基础库</td><td>随 APK 构建</td><td>Apache License 2.0</td><td>应用框架与界面</td><td><a href="https://developer.android.com/jetpack">https://developer.android.com/jetpack</a></td></tr>
+</tbody></table></div>
+<p>LibVLC 以独立动态库（.so）形式随 APK 打包，未修改其源代码。依据 LGPL-2.1，你可以自行替换上述动态库文件；相关许可证全文见 <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html</a> ，Apache License 2.0 全文见 <a href="https://www.apache.org/licenses/LICENSE-2.0">https://www.apache.org/licenses/LICENSE-2.0</a> 。</p>
+<p>上述组件均不收集任何信息、不联网（安装包未声明网络权限，也不含任何联网能力）。</p>
+<h2>八、未成年人保护</h2>
+<p>本应用为工具类软件，不面向未成年人单独提供服务，不收集任何未成年人个人信息，不含社交、直播、付费、广告、推荐算法等功能。</p>
+<p>若未成年人使用本应用，请在监护人指导下进行，并注意合理控制使用时长。</p>
+<h2>九、你的权利</h2>
+<p>由于本应用不收集个人信息，不存在&quot;查询、更正、删除个人信息&quot;的远程流程。你可以：</p>
+<ul>
+<li>在应用内随时删除单条笔记、清空某个文件的播放进度；</li>
+<li>通过「移出列表」删除本应用保存的某个文件记录；</li>
+<li>通过系统设置撤销悬浮窗、通知等权限授权；</li>
+<li>卸载本应用，一次性清除本应用保存的全部本地数据。</li>
+</ul>
+<h2>十、内容免责</h2>
+<p>本应用<strong>不提供、不传播任何视频内容</strong>，仅作为播放工具使用你设备上已有的媒体文件。你导入、播放的内容的合法性（包括版权）由你自行负责。请勿使用本应用播放或传播侵犯他人合法权益的内容。</p>
+<h2>十一、本政策的变更</h2>
+<p>若本应用未来新增功能导致信息处理方式发生变化，我们会在应用内以弹窗方式再次征得你的同意，并更新本页面。</p>
+<p>重大变更会同时在应用内「关于」页标注更新日期。</p>
+<h2>十二、如何联系我们</h2>
+<p>如对本政策有任何疑问、意见或投诉，可通过以下方式联系开发者：</p>
+<p><strong>邮箱：345201311@qq.com</strong></p>
+<p>我们将在 15 个工作日内回复。</p>
+</body>
+</html>
